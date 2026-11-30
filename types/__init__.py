@@ -24,14 +24,30 @@ if typing.TYPE_CHECKING:
     from .moderate_response import ModerateResponse
     from .moderate_response_status import ModerateResponseStatus
     from .record import Record
+    from .record_compliant_webhook_event import RecordCompliantWebhookEvent
+    from .record_compliant_webhook_event_event import RecordCompliantWebhookEventEvent
+    from .record_flagged_webhook_event import RecordFlaggedWebhookEvent
+    from .record_flagged_webhook_event_event import RecordFlaggedWebhookEventEvent
     from .record_input import RecordInput
     from .record_moderation_status import RecordModerationStatus
     from .record_response import RecordResponse
     from .success_response import SuccessResponse
     from .user import User
     from .user_action_status import UserActionStatus
+    from .user_banned_webhook_event import UserBannedWebhookEvent
+    from .user_banned_webhook_event_event import UserBannedWebhookEventEvent
+    from .user_compliant_webhook_event import UserCompliantWebhookEvent
+    from .user_compliant_webhook_event_event import UserCompliantWebhookEventEvent
     from .user_input import UserInput
     from .user_response import UserResponse
+    from .user_suspended_webhook_event import UserSuspendedWebhookEvent
+    from .user_suspended_webhook_event_event import UserSuspendedWebhookEventEvent
+    from .webhook_record_payload import WebhookRecordPayload
+    from .webhook_record_payload_status import WebhookRecordPayloadStatus
+    from .webhook_record_user import WebhookRecordUser
+    from .webhook_record_user_status import WebhookRecordUserStatus
+    from .webhook_user_payload import WebhookUserPayload
+    from .webhook_user_payload_status import WebhookUserPayloadStatus
 _dynamic_imports: typing.Dict[str, str] = {
     "Content": ".content",
     "ContentExternalUrls": ".content_external_urls",
@@ -51,14 +67,30 @@ _dynamic_imports: typing.Dict[str, str] = {
     "ModerateResponse": ".moderate_response",
     "ModerateResponseStatus": ".moderate_response_status",
     "Record": ".record",
+    "RecordCompliantWebhookEvent": ".record_compliant_webhook_event",
+    "RecordCompliantWebhookEventEvent": ".record_compliant_webhook_event_event",
+    "RecordFlaggedWebhookEvent": ".record_flagged_webhook_event",
+    "RecordFlaggedWebhookEventEvent": ".record_flagged_webhook_event_event",
     "RecordInput": ".record_input",
     "RecordModerationStatus": ".record_moderation_status",
     "RecordResponse": ".record_response",
     "SuccessResponse": ".success_response",
     "User": ".user",
     "UserActionStatus": ".user_action_status",
+    "UserBannedWebhookEvent": ".user_banned_webhook_event",
+    "UserBannedWebhookEventEvent": ".user_banned_webhook_event_event",
+    "UserCompliantWebhookEvent": ".user_compliant_webhook_event",
+    "UserCompliantWebhookEventEvent": ".user_compliant_webhook_event_event",
     "UserInput": ".user_input",
     "UserResponse": ".user_response",
+    "UserSuspendedWebhookEvent": ".user_suspended_webhook_event",
+    "UserSuspendedWebhookEventEvent": ".user_suspended_webhook_event_event",
+    "WebhookRecordPayload": ".webhook_record_payload",
+    "WebhookRecordPayloadStatus": ".webhook_record_payload_status",
+    "WebhookRecordUser": ".webhook_record_user",
+    "WebhookRecordUserStatus": ".webhook_record_user_status",
+    "WebhookUserPayload": ".webhook_user_payload",
+    "WebhookUserPayloadStatus": ".webhook_user_payload_status",
 }
 
 
@@ -102,12 +134,28 @@ __all__ = [
     "ModerateResponse",
     "ModerateResponseStatus",
     "Record",
+    "RecordCompliantWebhookEvent",
+    "RecordCompliantWebhookEventEvent",
+    "RecordFlaggedWebhookEvent",
+    "RecordFlaggedWebhookEventEvent",
     "RecordInput",
     "RecordModerationStatus",
     "RecordResponse",
     "SuccessResponse",
     "User",
     "UserActionStatus",
+    "UserBannedWebhookEvent",
+    "UserBannedWebhookEventEvent",
+    "UserCompliantWebhookEvent",
+    "UserCompliantWebhookEventEvent",
     "UserInput",
     "UserResponse",
+    "UserSuspendedWebhookEvent",
+    "UserSuspendedWebhookEventEvent",
+    "WebhookRecordPayload",
+    "WebhookRecordPayloadStatus",
+    "WebhookRecordUser",
+    "WebhookRecordUserStatus",
+    "WebhookUserPayload",
+    "WebhookUserPayloadStatus",
 ]
